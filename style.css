@@ -1,0 +1,173 @@
+/* Базовые стили */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-top: 10px;
+}
+
+h2 {
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Контейнер приложения */
+.app-container {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    margin-top: 20px;
+}
+
+/* Ссылка "Назад" */
+.back-link {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #007bff;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.back-link:hover {
+    color: #0056b3;
+}
+
+
+/* --- Стили для Меню (index.html) --- */
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.menu-btn {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    padding: 18px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    background-color: #007bff;
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.menu-btn:hover {
+    background-color: #0056b3;
+}
+
+.menu-btn:active {
+    transform: scale(0.99);
+}
+
+/* --- Стили для Квиза (quiz1.html, quiz2.html) --- */
+.quiz-container {
+    width: 100%;
+}
+
+#question-text {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+    min-height: 50px;
+}
+
+/* Кнопки ответов */
+#answer-buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: left;
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.btn:hover:not(:disabled) {
+    background-color: #e9ecef;
+    border-color: #adb5bd;
+}
+
+.btn:active:not(:disabled) {
+    transform: scale(0.99);
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.9;
+}
+
+/* Стили для правильных/неправильных ответов */
+.btn.correct {
+    background-color: #d1e7dd;
+    border-color: #a3cfa4;
+    color: #0a3622;
+    font-weight: 700;
+}
+
+.btn.wrong {
+    background-color: #f8d7da;
+    border-color: #f5c2c7;
+    color: #58151c;
+}
+
+/* Кнопка "Следующий" / "Рестарт" */
+#next-btn, #restart-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.2s;
+}
+
+#next-btn:hover, #restart-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Результаты */
+#results-container {
+    text-align: center;
+}
+
+#results-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Утилиты */
+.hidden {
+    display: none;
+}
